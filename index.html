@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supriya Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0d1117, #1f2937);
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            color: #00ffcc;
+            margin-top: 40px;
+            font-size: 40px;
+            text-shadow: 0 0 10px #00ffcc;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        p {
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        .box {
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            border-radius: 15px;
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 15px #00ffcc;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: slideUp 1s ease;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #00ffcc;
+        }
+
+        h2 {
+            color: #00ffcc;
+        }
+
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        footer {
+            margin-top: 30px;
+            padding: 10px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🔥 Hi, I'm P. Supriya</h1>
+    <p>👨‍🔧 Mechanical Engineering Student</p>
+    <p>💻 Learning Coding & Technology</p>
+
+    <div class="box">
+        <h2>📌 About Me</h2>
+        <p>I am a passionate mechanical engineering student.</p>
+        <p>I love designing machines and learning new technologies.</p>
+    </div>
+
+    <div class="box">
+        <h2>⚙️ Skills</h2>
+        <p>🔧 Machine Design</p>
+        <p>📐 CAD Modeling</p>
+        <p>💻 Basic Programming</p>
+    </div>
+
+    <div class="box">
+        <h2>🚀 Projects</h2>
+        <p>🔩 Mechanical Mini Projects</p>
+        <p>📊 Engineering Assignments</p>
+    </div>
+
+    <div class="box">
+        <h2>📞 Contact</h2>
+        <p>📱 Mobile: 8610153802</p>
+        <p>📧 Email: supriyapalanisami@gmail.com</p>
+        <p>🌐 GitHub: 
+            <a href="https://github.com/supriya">
+                github.com/supriya
+            </a>
+        </p>
+    </div>
+
+    <footer>
+        😎 Designed by Supriya | 2026
+    </footer>
+
+</body>
+</html>
